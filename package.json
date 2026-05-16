@@ -1,0 +1,52 @@
+{
+  "name": "js-boilerplate",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon --watch './' --ext js --exec node index.js",
+    "start": "node index.js",
+    "test": "jest",
+    "test:coverage": "jest --coverage",
+    "coverage:badge": "jest --coverage && jest-badge-generator",
+    "lint": "eslint .",
+    "prisma:generate": "prisma generate",
+    "prisma:db-push": "prisma db push",
+    "prisma:migrate": "prisma migrate dev --name init"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shrinivas-1111/node-js-boilerplate.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/shrinivas-1111/node-js-boilerplate/issues"
+  },
+  "homepage": "https://github.com/shrinivas-1111/node-js-boilerplate#readme",
+  "dependencies": {
+    "@prisma/client": "latest",
+    "bcryptjs": "latest",
+    "cors": "^2.8.5",
+    "dotenv": "latest",
+    "express": "^5.1.0",
+    "jsonwebtoken": "latest",
+    "morgan": "^1.10.0",
+    "pg": "latest"
+  },
+  "devDependencies": {
+    "@babel/preset-env": "^7.29.2",
+    "@eslint/js": "^9.39.4",
+    "babel-jest": "^30.3.0",
+    "eslint": "^9.39.4",
+    "globals": "^17.4.0",
+    "jest": "^30.0.4",
+    "jest-badge-generator": "^1.1.5",
+    "nodemon": "^3.1.10",
+    "prisma": "latest"
+  },
+  "prisma": {
+    "seed": "node prisma/seed.js"
+  }
+}
